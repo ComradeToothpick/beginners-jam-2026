@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://dsm10gj7nrssd"]
+
+[ext_resource type="Texture2D" uid="uid://c6lr6kgvr82hp" path="res://scripting_first_script_icon.svg" id="1_wtcfe"]
+[ext_resource type="Script" uid="uid://ckdgsoc2ngkis" path="res://Click_Drag.gd" id="2_0e48y"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_0e48y"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wtcfe"]
+size = Vector2(128, 128)
+
+[node name="Node2D" type="Node2D" unique_id=1942470666]
+
+[node name="AnimatableBody2D" type="AnimatableBody2D" parent="." unique_id=921375399]
+position = Vector2(556, 317)
+input_pickable = true
+physics_material_override = SubResource("PhysicsMaterial_0e48y")
+script = ExtResource("2_0e48y")
+
+[node name="Sprite2D" type="Sprite2D" parent="AnimatableBody2D" unique_id=295827579]
+position = Vector2(0, -1)
+texture = ExtResource("1_wtcfe")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AnimatableBody2D" unique_id=1811160352]
+shape = SubResource("RectangleShape2D_wtcfe")
