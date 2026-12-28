@@ -3,3 +3,6 @@
 /android/
 /addons/
 /elves-on-strike/
+*.uid
+*.import
+.editorconfig
