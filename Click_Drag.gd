@@ -1,6 +1,8 @@
 extends AnimatableBody2D
 
+var carrying = false
 var mouse_down = false
+var mouse_inside = false
 var offset = Vector2(0, 0)
 
 # Called when the node enters the scene tree for the first time.
@@ -10,8 +12,20 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	if (mouse_down and mouse_shape_entered):
+	if (mouse_down and mouse_inside):
+		carrying = true
 		position = get_global_mouse_position() + offset
+	else:
+		if carrying and mouse_down:
+			position = get_global_mouse_position() + offset
+		else:
+			carrying = false
+
+func _mouse_enter() -> void:
+	mouse_inside = true
+
+func _mouse_exit() -> void:
+	mouse_inside = false
 
 func _unhandled_input(event):
 	if event is InputEventKey:
