@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://dngei2esaimtf"]
+
+[ext_resource type="Script" uid="uid://ckdgsoc2ngkis" path="res://Click_Drag.gd" id="1_08o1k"]
+[ext_resource type="Texture2D" uid="uid://bynae0asljj26" path="res://job_application.jpg" id="2_3q2pf"]
+[ext_resource type="Texture2D" uid="uid://3v1ajwg2uc38" path="res://icon.svg" id="3_3q2pf"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_u1ehv"]
+size = Vector2(473, 499)
+
+[sub_resource type="LabelSettings" id="LabelSettings_08o1k"]
+line_spacing = 12.0
+font_color = Color(0, 0, 0, 1)
+
+[node name="Form" type="AnimatableBody2D" unique_id=1706671098]
+input_pickable = true
+script = ExtResource("1_08o1k")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=406282987]
+texture = ExtResource("2_3q2pf")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1621732606]
+position = Vector2(0.5, 0.5)
+shape = SubResource("RectangleShape2D_u1ehv")
+
+[node name="BoxContainer" type="BoxContainer" parent="." unique_id=290985281]
+offset_left = -219.0
+offset_top = -175.0
+offset_right = 224.0
+offset_bottom = 66.0
+mouse_filter = 0
+
+[node name="Label" type="Label" parent="BoxContainer" unique_id=671860915]
+layout_mode = 2
+text = "Name: 
+Address:
+Length:
+Height:
+Weight:
+Wrapping Colour: 
+Bow Colour: "
+label_settings = SubResource("LabelSettings_08o1k")
+horizontal_alignment = 2
+
+[node name="BoxContainer" type="BoxContainer" parent="BoxContainer" unique_id=957864875]
+layout_mode = 2
+vertical = true
+
+[node name="NameField" type="LineEdit" parent="BoxContainer/BoxContainer" unique_id=1053967827]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+max_length = 64
+caret_blink = true
+
+[node name="AddrField" type="LineEdit" parent="BoxContainer/BoxContainer" unique_id=1844981758]
+layout_mode = 2
+
+[node name="LengthField" type="LineEdit" parent="BoxContainer/BoxContainer" unique_id=1651196389]
+layout_mode = 2
+
+[node name="HeightField" type="LineEdit" parent="BoxContainer/BoxContainer" unique_id=2131147107]
+layout_mode = 2
+
+[node name="WeightField" type="LineEdit" parent="BoxContainer/BoxContainer" unique_id=531359288]
+layout_mode = 2
+
+[node name="WrapColField" type="LineEdit" parent="BoxContainer/BoxContainer" unique_id=165013345]
+layout_mode = 2
+
+[node name="BowColField" type="LineEdit" parent="BoxContainer/BoxContainer" unique_id=513393348]
+layout_mode = 2
+
+[node name="Container" type="BoxContainer" parent="." unique_id=1483076249]
+offset_left = 30.0
+offset_top = 104.0
+offset_right = 225.0
+offset_bottom = 240.0
+
+[node name="SubmitButton" type="Button" parent="Container" unique_id=1172966377]
+layout_mode = 2
+text = "Submit"
+icon = ExtResource("3_3q2pf")
