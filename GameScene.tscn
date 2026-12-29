@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://b0dt6khxhxfnc"]
+
+[ext_resource type="Texture2D" uid="uid://dut2nrjxit2vb" path="res://3329295.jpg" id="1_eqhe0"]
+[ext_resource type="Script" uid="uid://hmvtd2at2n6y" path="res://game_scene.gd" id="1_haeiw"]
+[ext_resource type="PackedScene" uid="uid://con3wodjokio5" path="res://Conveyor.tscn" id="2_k77ap"]
+
+[node name="GameScene" type="Node2D" unique_id=1705415883]
+script = ExtResource("1_haeiw")
+
+[node name="Background" type="TextureRect" parent="." unique_id=29368291]
+modulate = Color(0.33660764, 0.3366076, 0.3366076, 1)
+custom_minimum_size = Vector2(1600, 900)
+offset_right = 1600.0
+offset_bottom = 900.0
+texture = ExtResource("1_eqhe0")
+expand_mode = 2
+
+[node name="Conveyor" parent="." unique_id=1981024766 instance=ExtResource("2_k77ap")]
+position = Vector2(-1, 488)

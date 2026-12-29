@@ -13,32 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Checks and Balances.md",
+                "file": "Events.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Checks and Balances"
-            }
-          }
-        ]
-      },
-      {
-        "id": "f100ad078c99318f",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "6fefdb42ae688ec9",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Ginger Muffins.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Ginger Muffins"
+              "title": "Events"
             }
           }
         ]
@@ -119,7 +102,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Checks and Balances.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -210,16 +192,16 @@
   },
   "active": "3f96e41827da612f",
   "lastOpenFiles": [
-    "Events.md",
-    "Main Character.md",
     "Ginger Muffins.md",
-    "Main Gameplay Loop.md",
+    "Main Character.md",
     "North Pole Customs Dept..md",
     "Santa's Workshop.md",
-    "The Revolutionaries.md",
+    "Checks and Balances.md",
     "Elves.md",
     "Elf Union.md",
-    "Checks and Balances.md",
+    "Events.md",
+    "Main Gameplay Loop.md",
+    "The Revolutionaries.md",
     "Welcome.md"
   ]
 }

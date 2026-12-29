@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://cnspljxi0m15k"]
+
+[ext_resource type="Texture2D" uid="uid://da0lcs7knqbaq" path="res://XRS_PROD_stainless_steel_roller_with_F182_bearings_1.webp" id="1_rvdq1"]
+
+[node name="Roller" type="Sprite2D" unique_id=2103370724]
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1846412494]
+offset_left = 50.0
+offset_right = 2098.0
+offset_bottom = 503.0
+rotation = 1.5707964
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_rvdq1")
