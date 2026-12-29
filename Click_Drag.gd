@@ -32,7 +32,8 @@ func _unhandled_input(event):
 		if event.pressed and event.keycode == KEY_ESCAPE:
 			get_tree().quit()
 	if event is InputEventMouseButton:
-		if event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
+		if event.pressed and event.button_index == MOUSE_BUTTON_LEFT and mouse_inside:
+			get_viewport().set_input_as_handled()
 			offset = position - get_global_mouse_position()
 			mouse_down = true
 		if !event.pressed and event.button_index == MOUSE_BUTTON_LEFT:

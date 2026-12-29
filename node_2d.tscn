@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://dfly17tntiee8" path="res://click_and_drag.tscn" id="1_wtcfe"]
 [ext_resource type="PackedScene" uid="uid://dngei2esaimtf" path="res://Form.tscn" id="2_0e48y"]
+[ext_resource type="PackedScene" uid="uid://bcq5xtsia2cpp" path="res://tape_measure.tscn" id="3_epypp"]
 
 [node name="Node2D" type="Node2D" unique_id=1942470666]
 
@@ -16,3 +17,6 @@ position = Vector2(268, 104)
 
 [node name="Form" parent="." unique_id=1706671098 instance=ExtResource("2_0e48y")]
 position = Vector2(672, 309)
+
+[node name="TapeMeasure" parent="." unique_id=566148791 instance=ExtResource("3_epypp")]
+position = Vector2(1054, 426)
