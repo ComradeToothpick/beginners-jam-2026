@@ -4,6 +4,7 @@ var carrying = false
 var mouse_down = false
 var mouse_inside = false
 var offset = Vector2(0, 0)
+var weight = 2.3
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
