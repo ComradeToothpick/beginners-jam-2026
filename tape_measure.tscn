@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://dt5cwq87bruf5" path="res://Click_Drag_Tape_Measure.gd" id="1_mnns3"]
 [ext_resource type="Texture2D" uid="uid://kursnc5lidah" path="res://stock_measring_tape.jpg" id="1_nviqm"]
 [ext_resource type="Texture2D" uid="uid://cykh7h4ma1qoc" path="res://tape_measure_head.PNG" id="3_0i8s6"]
+[ext_resource type="Script" uid="uid://wr7271y7d4be" path="res://tape_measurment.gd" id="3_0kdcv"]
 [ext_resource type="Script" uid="uid://bc6vey6orsdxk" path="res://Click_Drag_Tape_Measure_Head.gd" id="3_8g06e"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_mnns3"]
@@ -23,9 +24,18 @@ texture = ExtResource("1_nviqm")
 position = Vector2(0, -0.5)
 shape = SubResource("RectangleShape2D_mnns3")
 
+[node name="Label" type="Label" parent="." unique_id=143635894]
+offset_left = -124.0
+offset_top = -7.0
+offset_right = -78.0
+offset_bottom = 16.0
+text = "0.0cm"
+script = ExtResource("3_0kdcv")
+
 [node name="AnimatableBody2D" type="AnimatableBody2D" parent="." unique_id=401600640]
 position = Vector2(-71, 37)
 input_pickable = true
+sync_to_physics = false
 script = ExtResource("3_8g06e")
 
 [node name="Sprite2D" type="Sprite2D" parent="AnimatableBody2D" unique_id=278285731]

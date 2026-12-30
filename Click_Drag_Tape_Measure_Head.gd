@@ -14,20 +14,18 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	if (mouse_down and mouse_inside):
-		carrying = true
-		if flipped:
-			position.x = maxf(get_global_mouse_position().x + offset.x, start_pos.x)
-		else:
-			position.x = minf(get_global_mouse_position().x + offset.x, start_pos.x)
-	else:
-		if carrying and mouse_down:
+	if !get_parent().carrying:
+		if ((mouse_down and mouse_inside) or (carrying and mouse_down)):
+			carrying = true
 			if flipped:
 				position.x = maxf(get_global_mouse_position().x + offset.x, start_pos.x)
 			else:
 				position.x = minf(get_global_mouse_position().x + offset.x, start_pos.x)
+			get_parent().measurment = roundf(abs(position.x - start_pos.x)) / 10
 		else:
-			carrying = false
+			position = start_pos
+			if carrying:
+				carrying = false
 
 func _mouse_enter() -> void:
 	mouse_inside = true
@@ -42,6 +40,5 @@ func _unhandled_input(event):
 			offset.x = position.x - get_global_mouse_position().x
 			mouse_down = true
 		if !event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
-			position = start_pos
-			offset = Vector2(0, 0)
+			get_parent().measurment = float(0)
 			mouse_down = false

@@ -16,7 +16,7 @@ position = Vector2(333, 393)
 position = Vector2(268, 104)
 
 [node name="Form" parent="." unique_id=1706671098 instance=ExtResource("2_0e48y")]
-position = Vector2(672, 309)
+position = Vector2(676, 375)
 
 [node name="TapeMeasure" parent="." unique_id=566148791 instance=ExtResource("3_epypp")]
-position = Vector2(1054, 426)
+position = Vector2(1255, 596)
