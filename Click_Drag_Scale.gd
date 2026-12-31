@@ -1,10 +1,11 @@
 extends Area2D
 
+@export var weight = 1.0
+
 var carrying = false
 var mouse_down = false
 var mouse_inside = false
 var offset = Vector2(0, 0)
-var weight = 1.0
 var measurment = 0.0
 var occupied = false
 var cur_object = null

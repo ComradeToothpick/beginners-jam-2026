@@ -45,28 +45,28 @@ horizontal_alignment = 2
 layout_mode = 2
 vertical = true
 
-[node name="NameField" type="LineEdit" parent="BoxContainer/BoxContainer" unique_id=1053967827]
+[node name="0NameField" type="LineEdit" parent="BoxContainer/BoxContainer" unique_id=1053967827]
 custom_minimum_size = Vector2(300, 0)
 layout_mode = 2
 max_length = 64
 caret_blink = true
 
-[node name="AddrField" type="LineEdit" parent="BoxContainer/BoxContainer" unique_id=1844981758]
+[node name="1AddrField" type="LineEdit" parent="BoxContainer/BoxContainer" unique_id=1844981758]
 layout_mode = 2
 
-[node name="LengthField" type="LineEdit" parent="BoxContainer/BoxContainer" unique_id=1651196389]
+[node name="2LengthField" type="LineEdit" parent="BoxContainer/BoxContainer" unique_id=1651196389]
 layout_mode = 2
 
-[node name="HeightField" type="LineEdit" parent="BoxContainer/BoxContainer" unique_id=2131147107]
+[node name="3HeightField" type="LineEdit" parent="BoxContainer/BoxContainer" unique_id=2131147107]
 layout_mode = 2
 
-[node name="WeightField" type="LineEdit" parent="BoxContainer/BoxContainer" unique_id=531359288]
+[node name="4WeightField" type="LineEdit" parent="BoxContainer/BoxContainer" unique_id=531359288]
 layout_mode = 2
 
-[node name="WrapColField" type="LineEdit" parent="BoxContainer/BoxContainer" unique_id=165013345]
+[node name="5WrapColField" type="LineEdit" parent="BoxContainer/BoxContainer" unique_id=165013345]
 layout_mode = 2
 
-[node name="BowColField" type="LineEdit" parent="BoxContainer/BoxContainer" unique_id=513393348]
+[node name="6BowColField" type="LineEdit" parent="BoxContainer/BoxContainer" unique_id=513393348]
 layout_mode = 2
 
 [node name="Container" type="BoxContainer" parent="." unique_id=1483076249]

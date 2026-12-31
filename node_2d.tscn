@@ -1,26 +1,38 @@
 [gd_scene format=3 uid="uid://dsm10gj7nrssd"]
 
-[ext_resource type="PackedScene" uid="uid://dfly17tntiee8" path="res://click_and_drag.tscn" id="1_wtcfe"]
+[ext_resource type="Script" uid="uid://bhqw011h4pp56" path="res://main.gd" id="1_d21ai"]
+[ext_resource type="PackedScene" uid="uid://dfly17tntiee8" path="res://Gift.tscn" id="1_wtcfe"]
 [ext_resource type="PackedScene" uid="uid://dngei2esaimtf" path="res://Form.tscn" id="2_0e48y"]
 [ext_resource type="PackedScene" uid="uid://bglvetybvx3cf" path="res://scale.tscn" id="2_0hol4"]
+[ext_resource type="PackedScene" uid="uid://con3wodjokio5" path="res://Conveyor.tscn" id="2_rj586"]
+[ext_resource type="Script" uid="uid://baph5cwtv4fsi" path="res://conveyor.gd" id="3_4d7sh"]
 [ext_resource type="PackedScene" uid="uid://bcq5xtsia2cpp" path="res://tape_measure.tscn" id="3_epypp"]
 
 [node name="Node2D" type="Node2D" unique_id=1942470666]
+script = ExtResource("1_d21ai")
+gift_scene = ExtResource("1_wtcfe")
+
+[node name="Conveyor" parent="." unique_id=1981024766 instance=ExtResource("2_rj586")]
+position = Vector2(-1, 370)
+script = ExtResource("3_4d7sh")
 
 [node name="Scale" parent="." unique_id=959150574 instance=ExtResource("2_0hol4")]
 position = Vector2(198, 737)
-
-[node name="AnimatableBody2D" parent="." unique_id=1635448046 instance=ExtResource("1_wtcfe")]
-position = Vector2(1038, 94)
-
-[node name="AnimatableBody2D3" parent="." unique_id=1961054979 instance=ExtResource("1_wtcfe")]
-position = Vector2(333, 393)
-
-[node name="AnimatableBody2D2" parent="." unique_id=736259698 instance=ExtResource("1_wtcfe")]
-position = Vector2(268, 104)
 
 [node name="Form" parent="." unique_id=1706671098 instance=ExtResource("2_0e48y")]
 position = Vector2(676, 375)
 
 [node name="TapeMeasure" parent="." unique_id=566148791 instance=ExtResource("3_epypp")]
 position = Vector2(1255, 596)
+
+[node name="Gift" parent="." unique_id=1635448046 instance=ExtResource("1_wtcfe")]
+position = Vector2(198, 229)
+
+[node name="Gift2" parent="." unique_id=690838110 instance=ExtResource("1_wtcfe")]
+position = Vector2(295, 114)
+
+[node name="Gift3" parent="." unique_id=526678677 instance=ExtResource("1_wtcfe")]
+position = Vector2(332, 243)
+
+[node name="Gift4" parent="." unique_id=1524814436 instance=ExtResource("1_wtcfe")]
+position = Vector2(1035, 117)

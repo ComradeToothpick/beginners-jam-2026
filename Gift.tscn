@@ -1,21 +1,24 @@
 [gd_scene format=3 uid="uid://dfly17tntiee8"]
 
-[ext_resource type="Script" uid="uid://ckdgsoc2ngkis" path="res://Click_Drag.gd" id="1_byadn"]
-[ext_resource type="Texture2D" uid="uid://3v1ajwg2uc38" path="res://icon.svg" id="2_byadn"]
+[ext_resource type="Script" uid="uid://bc3n67rjw255u" path="res://Gift.gd" id="1_d3jiv"]
+[ext_resource type="Texture2D" uid="uid://hvy6g0xl0uw0" path="res://cardsLarge_tilemap.png" id="2_d3jiv"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_0e48y"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wtcfe"]
-size = Vector2(128, 128)
+size = Vector2(40, 58)
 
-[node name="AnimatableBody2D" type="AnimatableBody2D" unique_id=1635448046]
+[node name="Gift" type="AnimatableBody2D" unique_id=1635448046]
 input_pickable = true
 physics_material_override = SubResource("PhysicsMaterial_0e48y")
-script = ExtResource("1_byadn")
+script = ExtResource("1_d3jiv")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1906711042]
 position = Vector2(0, -1)
-texture = ExtResource("2_byadn")
+texture = ExtResource("2_d3jiv")
+hframes = 14
+vframes = 4
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1336173812]
+position = Vector2(-1, -1)
 shape = SubResource("RectangleShape2D_wtcfe")
