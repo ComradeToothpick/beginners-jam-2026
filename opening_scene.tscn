@@ -1,0 +1,87 @@
+[gd_scene format=3 uid="uid://cdu5io056vgwp"]
+
+[ext_resource type="Script" uid="uid://6u5pjvm406uo" path="res://opening_scene.gd" id="1_x7dql"]
+[ext_resource type="Texture2D" uid="uid://bu287oiv3vm3m" path="res://Mountains and Lake.png" id="2_n0ess"]
+[ext_resource type="FontFile" uid="uid://cjuux0i2jmsck" path="res://Dialogue/Ancient Modern Tales.otf" id="3_etrj5"]
+[ext_resource type="Theme" uid="uid://d0bimtelwhrgt" path="res://UI/menu_button_theme.tres" id="4_n0ess"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_525qg"]
+font = ExtResource("3_etrj5")
+font_size = 128
+font_color = Color(0.54640853, 7.3399394e-07, 3.85046e-07, 1)
+shadow_size = 5
+shadow_color = Color(0, 0, 0, 1)
+shadow_offset = Vector2(4, 4)
+
+[node name="OpeningScene" type="Node2D" unique_id=1352757950]
+script = ExtResource("1_x7dql")
+
+[node name="Control" type="Control" parent="." unique_id=1886862733]
+custom_maximum_size = Vector2(1600, 900)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="TextureRect" parent="Control" unique_id=703323857]
+modulate = Color(0.076, 0.18553333, 0.2, 1)
+custom_maximum_size = Vector2(1600, 900)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 1600.0
+offset_bottom = 900.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_n0ess")
+
+[node name="MarginContainer" type="MarginContainer" parent="Control" unique_id=998455872]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 1600.0
+offset_bottom = 900.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_top = 97
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control/MarginContainer" unique_id=1522269518]
+layout_mode = 2
+
+[node name="Title" type="Label" parent="Control/MarginContainer/VBoxContainer" unique_id=165298787]
+layout_mode = 2
+text = "the North Pole Customs Dept.
+
+"
+label_settings = SubResource("LabelSettings_525qg")
+horizontal_alignment = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="Control/MarginContainer/VBoxContainer" unique_id=1396863486]
+layout_mode = 2
+theme_override_constants/margin_left = 500
+theme_override_constants/margin_right = 500
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control/MarginContainer/VBoxContainer/MarginContainer" unique_id=273222124]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="NewGameButton" type="Button" parent="Control/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer" unique_id=947493807]
+layout_mode = 2
+theme = ExtResource("4_n0ess")
+text = "New Game"
+
+[node name="ContinueButton" type="Button" parent="Control/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer" unique_id=471083666]
+layout_mode = 2
+theme = ExtResource("4_n0ess")
+text = "Load Game"
+
+[node name="QuitButton" type="Button" parent="Control/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer" unique_id=665899420]
+layout_mode = 2
+theme = ExtResource("4_n0ess")
+text = "Quit"
+
+[connection signal="pressed" from="Control/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/NewGameButton" to="." method="_on_new_game_button_pressed"]

@@ -1,0 +1,26 @@
+[gd_resource type="Theme" format=3 uid="uid://d0bimtelwhrgt"]
+
+[ext_resource type="FontFile" uid="uid://ca15qo4xbkfb8" path="res://Dialogue/wayfarers-toy-box.ttf" id="1_b148n"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_n0ess"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_mk21b"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_etrj5"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_x7dql"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_fynoa"]
+
+[resource]
+Button/colors/font_color = Color(0.26999998, 1, 0.47683328, 1)
+Button/colors/font_disabled_color = Color(0.47, 0.47, 0.47, 1)
+Button/colors/font_hover_color = Color(0.65999997, 1, 0.745, 1)
+Button/colors/font_pressed_color = Color(0.044799995, 0.21, 0.041999996, 1)
+Button/font_sizes/font_size = 36
+Button/fonts/font = ExtResource("1_b148n")
+Button/styles/disabled = SubResource("StyleBoxEmpty_n0ess")
+Button/styles/focus = SubResource("StyleBoxEmpty_mk21b")
+Button/styles/hover = SubResource("StyleBoxEmpty_etrj5")
+Button/styles/normal = SubResource("StyleBoxEmpty_x7dql")
+Button/styles/pressed = SubResource("StyleBoxEmpty_fynoa")
