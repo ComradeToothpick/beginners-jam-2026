@@ -85,3 +85,4 @@ theme = ExtResource("4_n0ess")
 text = "Quit"
 
 [connection signal="pressed" from="Control/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/NewGameButton" to="." method="_on_new_game_button_pressed"]
+[connection signal="pressed" from="Control/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/QuitButton" to="." method="_on_quit_button_pressed"]
