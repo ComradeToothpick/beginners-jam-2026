@@ -3,7 +3,8 @@ extends Node2D
 @export var gift_scene: PackedScene
 
 @export var spawn_pos = Vector2(0, 370)
-@export var spawn_cooldown = 5
+@export var spawn_cooldown = 30
+
 var accum = 0.0
 
 # Called when the node enters the scene tree for the first time.

@@ -14,9 +14,9 @@ script = ExtResource("1_4k1en")
 shape = SubResource("RectangleShape2D_4k1en")
 
 [node name="Label" type="Label" parent="." unique_id=1957286154]
-offset_left = -22.0
+offset_left = -117.0
 offset_top = -113.0
-offset_right = 19.0
+offset_right = -76.0
 offset_bottom = -90.0
 text = "0.0kg"
 script = ExtResource("2_03o5o")

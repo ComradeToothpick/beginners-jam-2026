@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bc3n67rjw255u" path="res://Gift.gd" id="1_d3jiv"]
 [ext_resource type="Texture2D" uid="uid://hvy6g0xl0uw0" path="res://cardsLarge_tilemap.png" id="2_d3jiv"]
+[ext_resource type="Texture2D" uid="uid://bcapc7h273esv" path="res://Shipping-Label-Template-New.jpg" id="3_gv8pm"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_0e48y"]
 
@@ -13,7 +14,7 @@ input_pickable = true
 physics_material_override = SubResource("PhysicsMaterial_0e48y")
 script = ExtResource("1_d3jiv")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1906711042]
+[node name="GiftSprite" type="Sprite2D" parent="." unique_id=1906711042]
 position = Vector2(0, -1)
 texture = ExtResource("2_d3jiv")
 hframes = 14
@@ -22,3 +23,9 @@ vframes = 4
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1336173812]
 position = Vector2(-1, -1)
 shape = SubResource("RectangleShape2D_wtcfe")
+
+[node name="StickerSprite" type="Sprite2D" parent="." unique_id=378398831]
+visible = false
+position = Vector2(4, -14)
+scale = Vector2(0.02, 0.02189781)
+texture = ExtResource("3_gv8pm")

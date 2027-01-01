@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://cgsvv8jao38mg"]
+
+[ext_resource type="Texture2D" uid="uid://bcapc7h273esv" path="res://Shipping-Label-Template-New.jpg" id="1_06tve"]
+[ext_resource type="Script" uid="uid://bp35s2jsb6jim" path="res://label.gd" id="2_i3osk"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_02dvo"]
+size = Vector2(1262.0002, 800)
+
+[node name="Label" type="Area2D" unique_id=1603461238]
+scale = Vector2(0.026941363, 0.025)
+script = ExtResource("2_i3osk")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=565968929]
+position = Vector2(-3.539815e-05, 0)
+shape = SubResource("RectangleShape2D_02dvo")
+
+[node name="LabelSprite" type="Sprite2D" parent="." unique_id=1753349992]
+texture = ExtResource("1_06tve")
