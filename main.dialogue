@@ -9,3 +9,22 @@ Nathan: Here are some choices.
 - End the conversation => END
 Nathan: For more information see the online documentation.
 => END
+
+~ susguy
+# Suspicious character who's not even up to anything bad... yet.
+Uh... hey.
+Um... Can you do me a huge favour?
+I need to get something out real quick.
+Blue package. Red bow. Can't miss it.
+... Thanks. 
+=> END
+
+~ susguy2
+if StoryGlobals.susguy_done:
+	... Thanks.
+	I really owe you one.
+else:
+	... Not cool.
+	$> StoryGlobals.susguy_revolutionary = true
+=> END
+

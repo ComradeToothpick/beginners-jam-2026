@@ -1,0 +1,23 @@
+# ~ start
+# Nathan: [[Hi|Hello|Howdy]], this is some dialogue.
+# Nathan: Here are some choices.
+# - First one
+# 	Nathan: You picked the first one.
+# - Second one
+# 	Nathan: You picked the second one.
+# - Start again => start
+# - End the conversation => END
+# Nathan: For more information see the online documentation.
+# => END
+
+~ start
+[wait=1][speed=0.3][next=2]Somewhere, hidden in the deep and old cracks, 
+[speed=0.3][next=2]in the spaces between bookshelves and walls, 
+[speed=0.3][next=1.5]there is a secret place. 
+[speed=0.3][next=auto]A secret place where [color=#22AA22]Gifts[/color] are made, and Happiness and Joy reign supreme. 
+[speed=0.3][next=auto]A place some people call...
+[speed=0.3][next=3]the [color=red]North Pole[/color].
+[speed=0.3][next=auto]The sturdy red tape of the Christmas bureaucracy holds everything together,
+[speed=0.3][next=auto] and one Department in particular is the adhesive backing on that tape.
+[speed=0.3][next=2]Welcome to...
+=> END
